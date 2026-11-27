@@ -1,0 +1,106 @@
+.vc-bgr-summary {
+    margin-bottom: 8px;
+}
+
+.vc-bgr-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.vc-bgr-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-height: 480px;
+    overflow-y: auto;
+}
+
+.vc-bgr-thumb {
+    position: relative;
+    cursor: pointer;
+}
+
+.vc-bgr-thumb img,
+.vc-bgr-thumb video {
+    display: block;
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
+    outline: 3px solid transparent;
+    transition: opacity 0.1s ease;
+}
+
+.vc-bgr-thumb-selected img,
+.vc-bgr-thumb-selected video {
+    outline-color: var(--status-danger);
+    opacity: 0.6;
+}
+
+.vc-bgr-mark {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    color: var(--status-danger);
+    font-weight: 700;
+}
+
+.vc-bgr-undo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.vc-bgr-btn {
+    padding: 6px 14px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    background: var(--button-secondary-background, #4e5058);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.vc-bgr-btn:hover:not(:disabled) {
+    filter: brightness(1.15);
+}
+
+.vc-bgr-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.vc-bgr-btn-danger {
+    background: var(--button-danger-background, #da373c);
+}
+
+.vc-bgr-btn-danger-outline {
+    background: transparent;
+    border-color: var(--button-danger-background, #da373c);
+    color: var(--text-danger, #fa777c);
+}
+
+.vc-bgr-btn-positive {
+    background: var(--button-positive-background, #248046);
+}
+
+.vc-bgr-btn-link {
+    background: transparent;
+    color: var(--text-link, #00a8fc);
+}
+
+.vc-bgr-summary,
+.vc-bgr-undo {
+    color: var(--text-default, var(--text-normal, #dbdee1));
+}
+
+.vc-bgr-status {
+    margin-bottom: 12px;
+    color: var(--text-muted, #b5bac1);
+    font-size: 14px;
+}
